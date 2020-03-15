@@ -1,6 +1,5 @@
-cd controll-tower
-
-ng new client
+    cd control-tower
+    ng new client
 
     Would you like to add Angular routing? Yes
 
