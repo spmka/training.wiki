@@ -76,4 +76,4 @@ The server was restartet because ts-node-dev recognized our change.
 ### Documentation links
 * https://www.typescriptlang.org/
 * https://expressjs.com/de/
-* https://www.npmjs.com/package/ts-node-dev
+* https://github.com/whitecolor/ts-node-dev#ts-node-dev
