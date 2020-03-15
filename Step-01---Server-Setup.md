@@ -11,7 +11,7 @@ Initialize a new package.json file which holds all dependencies we need for the 
 
 Install TypeScript as a development dependency and ExpressJS as a runtime dependency. This command modify the package.json file.
 
-    npm install --save-dev typescript
+    npm install --save-dev typescript ts-node-dev @types/express
     npm install --save express
 
 [[https://github.com/spmka/training/blob/master/doc/images/init-server.jpg]]
