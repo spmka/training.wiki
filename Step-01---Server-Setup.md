@@ -11,6 +11,8 @@ Install TypeScript as a development dependency and ExpressJS as a runtime depend
     npm install --save-dev typescript
     npm install --save express
 
+npm install --save express
+
 Documentation links:
 * https://www.typescriptlang.org/
 * https://expressjs.com/de/
