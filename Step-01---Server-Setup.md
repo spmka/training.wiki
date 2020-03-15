@@ -1,9 +1,16 @@
-mkdir controll-tower
-cd controll-tower
-mkdir server
+Create a new directory and initialize a NodeJS project:
 
-ng new client
--> Would you like to add Angular routing? Yes
--> Which stylesheet format would you like to use? SCSS
+    mkdir control-tower
+    cd control-tower
+    mkdir server
+    cd server
+    npm init -f
 
+Install TypeScript as a development dependency and ExpressJS as a runtime dependency:
 
+    npm install --save-dev typescript
+    npm install --save express
+
+Documentation links:
+* https://www.typescriptlang.org/
+* https://expressjs.com/de/
