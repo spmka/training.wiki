@@ -30,6 +30,8 @@ The package.json file looks now like this:
       "author": "",
       "license": "ISC",
       "devDependencies": {
+        "@types/express": "^4.17.3",
+        "ts-node-dev": "^1.0.0-pre.44",
         "typescript": "^3.8.3"
       },
       "dependencies": {
