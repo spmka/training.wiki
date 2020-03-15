@@ -1,20 +1,29 @@
-Create a new directory and initialize a NodeJS project:
+## Setup the server project
+### Create a new directory and initialize a NodeJS project:
 
     mkdir control-tower
     cd control-tower
     mkdir server
     cd server
 
-Initialize a new package.json file which holds all dependencies we need for the project
+### Initialize a new package.json file which holds all dependencies we need for the project
 
     npm init -f
 
-Install TypeScript as a development dependency and ExpressJS as a runtime dependency. This command modify the package.json file.
+### Install TypeScript as a development dependency and ExpressJS as a runtime dependency. This command modify the package.json file.
 
     npm install --save-dev typescript ts-node-dev @types/express
     npm install --save express
 
 [[https://github.com/spmka/training/blob/master/doc/images/init-server.jpg]]
+
+### Modify package.json
+We open Visual Studio Code in the server directory and make 3 changes to package.json:
+* replace *"main": "index.js"* with *"main": "server.ts"*
+* delete the line under *"scripts"* that begins with *"test"*, we do not need it now
+* add the following line under *"scripts"*:
+
+    *"start": "tsnd --respawn server.ts"*
 
 The package.json file looks now like this:
 
@@ -22,9 +31,9 @@ The package.json file looks now like this:
       "name": "server",
       "version": "1.0.0",
       "description": "",
-      "main": "index.js",
+      "main": "server.ts",
       "scripts": {
-        "test": "echo \"Error: no test specified\" && exit 1"
+        "start": "tsnd --respawn server.ts"
       },
       "keywords": [],
       "author": "",
@@ -39,8 +48,32 @@ The package.json file looks now like this:
       }
     }
 
+## Create the server and run it
+### Create a new file called *server.ts* in the server directory.
+And we add one line to the file and save it line:
+* *console.log("Hello Wordl!");*
+
+### Start the server
+* Open a terminal window in VSCode (Terminal -> New Terminal)
+* Ensure that server is the current directory
+* Type *npm start* and hit enter, the terminal should show a similar output like:
 
 
-Documentation links:
+      tsnd --respawn server.ts
+      Using ts-node version 8.6.2, typescript version 3.8.3
+      Hello Wordl!
+
+### Check automatically restart of the server
+* Change the contents of *server.ts* by adding a second exclamation mark after *World!*
+* Save *server.ts* and the terminal should show something like:
+
+      [INFO] 18:55:05 Restarting: control-tower/server/server.ts has been modified
+      Using ts-node version 8.6.2, typescript version 3.8.3
+      Hello Wordl!!
+
+The server was restartet because ts-node-dev recognized our change.
+ 
+### Documentation links
 * https://www.typescriptlang.org/
 * https://expressjs.com/de/
+* https://www.npmjs.com/package/ts-node-dev
