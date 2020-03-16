@@ -1,3 +1,8 @@
+## Contents
+* We setup the server project
+* We install needed components
+* We create a minimal running program to check our environment
+
 ## Setup the server project
 ### Create a new directory and initialize a NodeJS project:
 
