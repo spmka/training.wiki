@@ -1,4 +1,4 @@
-## Contents
+## Content
 * We setup the server project
 * We install needed components
 * We create a minimal running program to check our environment
