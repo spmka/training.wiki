@@ -1,6 +1,25 @@
 ## Content
+* We define some settings for VSCode
 * We create a running server with some endpoints
-* We test the endpoints with the Visual-Studio-Code Plugin *Rest-Client*.
+* We test the endpoints with the VSCode Plugin *Rest-Client*.
+
+## Settings in VSCode
+
+Open the settings dialog in VSCode -> File -> Preferences -> Settings.
+Select the *Worksapce* settings.
+Change any value, VSCode should create a folder *.vscode* with a file *settings.json*.
+
+Open this file and replace the content with the lines below and save the file.
+
+    {
+      "javascript.format.insertSpaceAfterOpeningAndBeforeClosingNonemptyBraces": false,
+      "typescript.format.insertSpaceAfterOpeningAndBeforeClosingNonemptyBraces": false,
+      "editor.useTabStops": false,
+      "editor.tabSize": 2,
+      "editor.detectIndentation": false,
+      "typescript.preferences.quoteStyle": "single",
+      "javascript.preferences.quoteStyle": "single"
+    }
 
 ## Installation of the *Rest-Client* Plugin
 Click the plugins button on the left of VSCode and type *rest client* in the search field on the top.
