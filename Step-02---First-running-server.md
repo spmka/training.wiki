@@ -20,6 +20,8 @@ Open this file and replace the content with the lines below and save the file.
       "typescript.preferences.quoteStyle": "single",
       "javascript.preferences.quoteStyle": "single"
     }
+## Creating a running server with some endpoints
+Refer to the training sessions and the files in step02.
 
 ## Installation of the *Rest-Client* Plugin
 Click the plugins button on the left of VSCode and type *rest client* in the search field on the top.
