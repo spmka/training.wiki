@@ -1,5 +1,6 @@
-##Content
-* We first install chance.js
+## Content
+* First we install chance.js
+* We use chance.js to create a lot of test data
 
 ## Installation of chance.js
 * Open a terminal in VSCode and cd into the server directory
