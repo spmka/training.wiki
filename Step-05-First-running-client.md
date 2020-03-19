@@ -22,6 +22,7 @@
     - client/.gitignore
     - client/.editorconfig
     - client/karma.conf.js
+    - client/tsconfig.spec.json
     - client/src/test.ts
     - client/src/app/app.component.spec.ts
 
