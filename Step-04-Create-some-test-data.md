@@ -5,9 +5,10 @@
 
 ## Installation of chance.js
 * Open a terminal in VSCode and cd into the server directory
-* Run the command *npm install chance --save*
+* Run the command *npm install chance --save* to install chance.js
+* Run the command *npm install @types/chance --save-dev* to install the typescript types for chance.js
 
-After the installation we have on new dependency and the *package.json* file looks like this:
+After the installation we have on new dependency, a new devDependency and the *package.json* file looks like this:
 
     {
       "name": "server",
@@ -21,6 +22,7 @@ After the installation we have on new dependency and the *package.json* file loo
       "author": "",
       "license": "ISC",
       "devDependencies": {
+        "@types/chance": "^1.0.9",
         "@types/express": "^4.17.3",
         "ts-node-dev": "^1.0.0-pre.44",
         "typescript": "^3.8.3"
