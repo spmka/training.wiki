@@ -1,6 +1,7 @@
 ## Content
 * First we install chance.js
-* We use chance.js to create a lot of test data
+* We use chance.js to create a lot of log entries test data
+* We use chance.js to create a lot of hardware usages test data
 
 ## Installation of chance.js
 * Open a terminal in VSCode and cd into the server directory
