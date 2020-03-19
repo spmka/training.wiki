@@ -8,4 +8,4 @@
 
 [Step-04 Create some test data with chance.js](https://github.com/spmka/training/wiki/Step-04-Create-some-test-data)
 
-[Step-05 Setup Client](https://github.com/spmka/training/wiki/Step-05-Setup-Client)
+[Step-05 Setup Client](https://github.com/spmka/training/wiki/Step-05-First-running-client)
