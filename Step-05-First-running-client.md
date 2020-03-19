@@ -1,8 +1,20 @@
 ## Content
+* We create a new Angular project
 * We cleanup the client directory
 * We setup an "empty" client an serve it
 
+## Create a new Angular project
+* cd into the *control-tower* folder
+* Run the command *ng new client*
+
+    -> Would you like to add Angular routing? **Yes**
+
+    -> Which stylesheet format would you like to use? **SCSS**
+
+[[https://github.com/spmka/training/blob/master/doc/images/init-client.jpg]]
+
 ## Cleanup client directory
+* cd into the folder *control-tower/client*
 * Delete the folder *client/e2e* we do not use this flavor of end to end tests
 * Delete the folder *client/.git* we do not use git directly 
 * Delete the files
