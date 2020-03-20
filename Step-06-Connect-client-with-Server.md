@@ -38,5 +38,6 @@
 
 ## Documentation links:
 * https://angular.io/guide/lifecycle-hooks#lifecycle-sequence
+* https://angular.io/guide/build#proxying-to-a-backend-server
 * https://angular.io/guide/http
 * https://en.wikipedia.org/wiki/Cross-origin_resource_sharing
