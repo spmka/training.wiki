@@ -5,6 +5,7 @@
 * We start client and server in 2 VSCode terminal windows. In each terminal we run the command npm start but in different folders (client and server)
 * The server call does not work because of [CORS](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing), we see a corresponding error message in the console of the browser 
 * We create a proxy configuration to access our server
+* We call our server successfully
 * We discuss Observables, Promises, Async Await and the Event Loop
 
 ## Setup Angular to use http calls
