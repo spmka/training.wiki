@@ -57,6 +57,10 @@
 
 * Stop the client (*Ctrl-C*) in the terminal window and restart the client with *npm start*
 
+* Now we see the successful call logged in the browsers console:
+
+    ![](https://github.com/spmka/training/blob/master/doc/images/first-http-call.jpg)
+
 ## Documentation links:
 * https://angular.io/guide/lifecycle-hooks#lifecycle-sequence
 * https://angular.io/guide/build#proxying-to-a-backend-server
