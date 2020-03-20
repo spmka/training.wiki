@@ -2,6 +2,7 @@
 * We create a new Angular project
 * We install the *Angular Essentials (Version 9)* plugin for VSCode
 * We cleanup the client directory
+* We learn what an *Angular Component* is
 * We setup an "empty" client an serve it
 
 ## Create a new Angular project
@@ -41,3 +42,5 @@
 
     ![](https://github.com/spmka/training/blob/master/doc/images/first-run.jpg)
     
+## Documentation Links
+* https://angular.io/guide/architecture-components
