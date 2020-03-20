@@ -35,6 +35,23 @@
       export class AppModule {}
 
 ## Setup Angular to use a proxy
+* We create a new file *client/proxy.conf.json* with the content below. Every http call to an url beginning with "*/api/...*" will be sent to the server "http://localhost:5000" adding the url path "*/...*" because of the *pathRewrite*.
+
+      {
+        "/api": {
+          "target": "http://localhost:5000",
+          "secure": false,
+          "pathRewrite": {
+            "^/api": ""
+          }
+        }
+      }
+
+* Now we change our *npm start* script in *package.json* to use our *proxy.conf.json* file
+
+      "start": "ng serve --proxy-config proxy.conf.json",
+
+* Stop (Ctrl-C) the client in the terminal window and restart with *npm start*
 
 ## Documentation links:
 * https://angular.io/guide/lifecycle-hooks#lifecycle-sequence
