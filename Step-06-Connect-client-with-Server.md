@@ -51,7 +51,11 @@
 
       "start": "ng serve --proxy-config proxy.conf.json",
 
-* Stop (Ctrl-C) the client in the terminal window and restart with *npm start*
+* Change the http call in *app.component.ts* to user our "*/api*" proxy definition (no protocol and host part in the url):
+
+      this.http.get<LogisticSystemList>('/api/logistic-systems')
+
+* Stop the client (*Ctrl-C*) in the terminal window and restart the client with *npm start*
 
 ## Documentation links:
 * https://angular.io/guide/lifecycle-hooks#lifecycle-sequence
