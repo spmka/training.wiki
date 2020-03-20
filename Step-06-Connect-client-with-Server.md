@@ -1,6 +1,9 @@
 ## Content
 * We setup our Angular app to use http calls
-* We create a first http request to our server -- This will not work because of [CORS](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing)
+* We modify *app.component.ts* to have a *ngOnInit()* method see [Angular Lifecycle Sequence](https://angular.io/guide/lifecycle-hooks#lifecycle-sequence)
+* We create a first http request to our server 
+* We start client and server in 2 VSCode terminal windows. In each terminal we run the command npm start but in different folders (client and server)
+* The server call does not work because of [CORS](https://en.wikipedia.org/wiki/Cross-origin_resource_sharing), we see a corresponding error message in the console of the browser 
 * We create a proxy configuration to access our server
 
 ## Setup Angular to use http calls
@@ -34,5 +37,6 @@
 ## Setup Angular to use a proxy
 
 ## Documentation links:
+* https://angular.io/guide/lifecycle-hooks#lifecycle-sequence
 * https://angular.io/guide/http
 * https://en.wikipedia.org/wiki/Cross-origin_resource_sharing
