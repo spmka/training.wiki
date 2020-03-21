@@ -9,3 +9,7 @@
 [Step-04 Create some test data with chance.js](https://github.com/spmka/training/wiki/Step-04-Create-some-test-data)
 
 [Step-05 Setup Client and run it](https://github.com/spmka/training/wiki/Step-05-First-running-client)
+
+[Step-06 Connect Client with Server](https://github.com/spmka/training/wiki/Step-06-Connect-Client-with-Server)
+
+[Step-07 Creating a Service](https://github.com/spmka/training/wiki/Step-07-Creating-a-service)
