@@ -17,7 +17,10 @@
 
     npm init -f
 
-### Install TypeScript as a development dependency and ExpressJS as a runtime dependency. This command modify the package.json file.
+### Install needed packages
+
+We install TypeScript, ts-node-dev and @types/express as a development dependency and ExpressJS as a runtime dependency.
+This command modifies the package.json file.
 
     npm install --save-dev typescript ts-node-dev @types/express
     npm install --save express
