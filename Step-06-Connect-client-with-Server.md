@@ -7,6 +7,7 @@
 * We create a proxy configuration to access our server
 * We call our server successfully
 * We discuss Observables, Promises, Async Await and the Event Loop
+* We discuss error handling for Observables, Promises and Async Await
 
 ## Setup Angular to use http calls
 * We add the *HttpClientModule* as an imported module to the file *app.module.ts*
