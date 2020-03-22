@@ -63,4 +63,5 @@
 * https://angular.io/guide/template-syntax#interpolation-
 * https://angular.io/guide/template-syntax#binding-syntax-an-overview
 * https://angular.io/guide/template-syntax#binding-types-and-targets
+* https://angular.io/guide/structural-directives
 * https://nx.dev/angular/getting-started/nx-and-cli
