@@ -1,6 +1,5 @@
 ## Content
 * We create a new Angular project
-* We install the *Angular Essentials (Version 9)* plugin for VSCode
 * We cleanup the client directory
 * We learn what an *Angular Component* is
 * We setup an "empty" client an serve it
