@@ -4,3 +4,4 @@
 
 ## Documentation links
 https://angular.io/guide/template-syntax#interpolation-
+https://angular.io/guide/template-syntax#binding-syntax-an-overview
