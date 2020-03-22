@@ -5,9 +5,10 @@
 ## Install Plugins
 * Start VSCode and select the plugins side bar
     ![](https://github.com/spmka/training/blob/master/doc/images/vscode-plugins-1.jpg)
-* Type *Angular Essentials* into the search field and press the green *Install* button
+* Type "*Angular Essentials*" into the search field and press the green *Install* button
     ![](https://github.com/spmka/training/blob/master/doc/images/vscode-plugins-2.jpg)
-* Type *Rainbow Brackets* into the search field and press the green *Install* button
+* Type "*Rainbow Brackets*" into the search field and press the green *Install* button
     ![](https://github.com/spmka/training/blob/master/doc/images/vscode-plugins-3.jpg)
-* Type *REST Client* into the search field and press the green *Install* button
+* Type "*REST Client*" into the search field and press the green *Install* button
     ![](https://github.com/spmka/training/blob/master/doc/images/vscode-plugins-4.jpg)
+* Close and Restart VSCode, if there is a dialog asking about Material Icon Theme confirm wit yes.
