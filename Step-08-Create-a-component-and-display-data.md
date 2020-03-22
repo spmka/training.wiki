@@ -2,6 +2,8 @@
 * We create a new component our dashboard, using the plugin *NX Console*
 * We create an Angular route to navigate to our new dashboard
 * We display data using Angular *Interpolation*
+* We use the structural directives "**ngFor*" and "**ngIf*"
+* We style the output via scss
 
 ## Create a new Angular Component with NX-Console
 * Select the *NX-Console* Icon in the sidebar
