@@ -13,4 +13,4 @@
     ![](https://github.com/spmka/training/blob/master/doc/images/vscode-plugins-4.jpg)
 * Type "*css navigation*" into the search field and press the green *Install* button
     ![](https://github.com/spmka/training/blob/master/doc/images/vscode-plugins-5.jpg)
-* Close and Restart VSCode, if there is a dialog asking about Material Icon Theme confirm wit yes.
+* Close and Restart VSCode, if there is a dialog asking about Material Icon Theme confirm with yes.
