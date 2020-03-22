@@ -1,7 +1,7 @@
 ## Content
 * We define some settings for VSCode
 * We create a running server with some endpoints
-* We test the endpoints with the VSCode Plugin *Rest-Client*.
+* We test the endpoints with the VSCode Plugin "*Rest-Client*"
 
 ## Settings in VSCode
 
@@ -22,12 +22,3 @@ Open this file and replace the content with the lines below and save the file.
     }
 ## Creating a running server with some endpoints
 Refer to the training sessions and the files in step02.
-
-## Installation of the *Rest-Client* Plugin
-Click the plugins button on the left of VSCode and type *rest client* in the search field on the top.
-
-![](https://github.com/spmka/training/blob/master/doc/images/Plugins.jpg)
-
-Select REST Client and click the green install button.
-
-![](https://github.com/spmka/training/blob/master/doc/images/REST%20Client%20Plugin.jpg)
