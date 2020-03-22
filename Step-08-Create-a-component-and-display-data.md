@@ -1,5 +1,6 @@
 ## Content
-* We create a new component, using the plugin *NX Console*
+* We create a new component our dashboard, using the plugin *NX Console*
+* We create an Angular route to navigate to our new dashboard
 * We display data using Angular *Interpolation*
 
 ## Documentation links
