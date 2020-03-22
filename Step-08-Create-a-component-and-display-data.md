@@ -27,6 +27,36 @@
 
 ![](https://github.com/spmka/training/blob/master/doc/images/nx-console-3.jpg)
 
+## Create a new Angular Route to our new dashboard
+* Modify *app.component.html*
+
+       <h1>Control Tower</h1>
+       <router-outlet></router-outlet>
+
+  *router-outlet* is a placeholder for the content of the component that is loaded by the route we navigate to
+
+* Modify *app-routing.module.ts*
+
+      import {NgModule} from '@angular/core';
+      import {Routes, RouterModule} from '@angular/router';
+      import {DashboardComponent} from './dashboard/dashboard.component';
+
+      const routes: Routes = [
+        {
+          path: "dashboard",
+          component: DashboardComponent
+        }
+      ];
+
+      @NgModule({
+        imports: [RouterModule.forRoot(routes)],
+        exports: [RouterModule]
+      })
+      export class AppRoutingModule {}
+
+    We define a route "*dashboard*" with its component "*DashboardComponent*".
+    The component will be loaded and displayed whenever we navigate to "*http://localhost:4200/dashboard*"
+
 ## Documentation links
 * https://angular.io/guide/template-syntax#interpolation-
 * https://angular.io/guide/template-syntax#binding-syntax-an-overview
