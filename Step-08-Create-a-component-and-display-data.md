@@ -15,7 +15,7 @@
 
     ![](https://github.com/spmka/training/blob/master/doc/images/nx-console-4.jpg)
 
-* Click the "*Run*" on the top left to execute the command, now the "*ng generate*" command is executed and modifies files
+* Click the "*Run*" button on the top left to execute the command, now the "*ng generate*" command is executed and modifies files
 
     ![](https://github.com/spmka/training/blob/master/doc/images/nx-console-5.jpg)
 
