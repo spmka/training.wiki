@@ -2,6 +2,8 @@
 * We add the Angular Material package to our project
 * We modify the app to use Angular Material ui components
 * We add some icons to our list of logistic systems
+* We start with css grid layout
+* We discuss about em and rem
 
 ## Adding Angular Material package to a project
 * Open a terminal window in VSCode
@@ -96,3 +98,5 @@
 * https://material.angular.io/components/categories
 * https://material.io/resources/icons/?style=outline
 * https://material.angular.io/components/icon/overview#svg-icons
+* https://css-tricks.com/snippets/css/complete-guide-grid/
+* https://medium.com/code-better/css-units-for-font-size-px-em-rem-79f7e592bb97
