@@ -4,6 +4,7 @@
 * We add some icons to our list of logistic systems
 * We start with css grid layout
 * We discuss about em and rem
+* We change the icons to icon buttons that call a method when clicked
 
 ## Adding Angular Material package to a project
 * Open a terminal window in VSCode
