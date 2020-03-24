@@ -20,7 +20,8 @@
       UPDATE src/app/app.module.ts (693 bytes)
       UPDATE angular.json (3820 bytes)
       UPDATE src/index.html (486 bytes)
-      UPDATE src/styles.scss (181 bytes)  
+      UPDATE src/styles.scss (181 bytes) 
+* Run "*npx ngcc*" in the terminal window this will compile all Angular Material components for the new Angular [Ivy](https://angular.io/guide/ivy) renderer, this is only needed once
 
 ## Modifying the code to use Angular Material
 * The installation of Angular Material added some global (for all components) styles to *src/styles.scss* we add a light grey background to the body element:
