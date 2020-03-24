@@ -37,6 +37,7 @@
         height: 100%;
         margin: 0;
         font-family: Roboto, "Helvetica Neue", sans-serif;
+        font-size: 14px;
         background-color: #eeeeee;
       }
 
