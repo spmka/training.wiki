@@ -82,8 +82,16 @@
         margin-bottom: 10px;
       }
 
+## Icons
+* We use [Material Design Icons](https://material.io/resources/icons/?style=outline)
+* In *src/index.html* there is a reference to the material icons font in a production environment the better way is to use svg icons that are served from the production server so that we are independent from the font served from google.
+
+      <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    svg icons are explained [here](https://material.angular.io/components/icon/overview#svg-icons)
 
 ## Documentation Links
 * https://material.angular.io/
 * https://material.angular.io/guide/getting-started
 * https://material.angular.io/components/categories
+* https://material.io/resources/icons/?style=outline
+* https://material.angular.io/components/icon/overview#svg-icons
