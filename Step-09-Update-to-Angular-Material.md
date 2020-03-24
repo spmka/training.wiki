@@ -1,7 +1,9 @@
 ## Content
-* We add Angular Material to our project
+* We add the Angular Material package to our project
+* We modify the app to use Angular Material ui components
+* We add some icons to our list of logistic systems
 
-## Adding Angular Material to a project
+## Adding Angular Material package to a project
 * Open a terminal window in VSCode
 * cd into the client directory
 * Run the command "*ng add @angular/material*"
@@ -19,6 +21,67 @@
       UPDATE angular.json (3820 bytes)
       UPDATE src/index.html (486 bytes)
       UPDATE src/styles.scss (181 bytes)  
+
+## Modifying the code to use Angular Material
+* The installation of Angular Material added some global (for all components) styles to *src/styles.scss* we add a light grey background to the body element:
+
+      html {
+        height: 100%;
+      }
+
+      body {
+        height: 100%;
+        margin: 0;
+        font-family: Roboto, "Helvetica Neue", sans-serif;
+        background-color: #eeeeee;
+      }
+
+* We add 2 imports for material buttons and material cards to *app.module.ts*
+    For each component we use, we must import the corresponding module, later we create an own module for material components.
+    The relevant import can be found in the api section of the Angular Material component, for example for buttons here at the top of the page: https://material.angular.io/components/button/api
+
+      import {MatButtonModule} from '@angular/material/button';
+      import {MatCardModule} from '@angular/material/card';
+      ...
+      imports: [
+        ...
+        MatButtonModule,
+        MatCardModule
+      ],
+* We make our buttons in *app.component.html* to [material buttons](https://material.angular.io/components/button/examples):
+
+      <button mat-raised-button color="primary" [routerLink]="['/']">Home</button>
+      <button mat-raised-button color="primary" [routerLink]="['dashboard']" routerLinkActive="active-route">Dashboard</button>
+* We display our logistic systems via [material cards](https://material.angular.io/components/card/overview):
+
+      <div *ngIf="logisticSystems.length === 0">
+        <mat-card>
+          <mat-card-title>Error</mat-card-title>
+          <mat-card-content>No logistic systems found!</mat-card-content>
+        </mat-card>
+      </div>
+
+      <mat-card *ngFor="let logisticSystem of logisticSystems">
+        <mat-card-title>{{logisticSystem.id}}</mat-card-title>
+        <mat-card-content>{{logisticSystem.name}}</mat-card-content>
+      </mat-card> 
+
+* We remove most of our styling from *app.component.scss* and replace it with
+
+      :host {
+        display: block;
+        padding: 10px;
+      }
+
+      button ~ button {
+        margin-left: 10px;
+      }
+
+      .active-route {
+        transform: translateX(10px) scale(1.2);
+        margin-bottom: 10px;
+      }
+
 
 ## Documentation Links
 * https://material.angular.io/
