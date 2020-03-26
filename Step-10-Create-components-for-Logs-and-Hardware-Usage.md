@@ -74,9 +74,21 @@
 
       @import 'styles/animations.scss';
 
-* We also import the animations file into *dashboard.component.scss* via:
+* We also import the animations file into *dashboard.component.scss* and use it there for our mat-cards
 
       @import '../styles/animations.scss';
+
+      mat-card {
+        margin-bottom: 10px;
+        max-width: 300px;
+        animation-name: appear-from-left;
+        animation-duration: 500ms;
+        animation-delay: 0;
+        animation-timing-function: ease-in-out;
+        animation-fill-mode: forwards;
+        opacity: 0;
+        transform: translateX(-100%);
+      }
 
 
 ## Documentation Links:
