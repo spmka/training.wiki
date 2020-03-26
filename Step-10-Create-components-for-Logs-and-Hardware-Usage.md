@@ -11,6 +11,72 @@
 
 * We animate the appearance of our app in *app.component.scss*
 
+      :host {
+        --animation-duration: 600ms;
+        --animation-timing-funtion: ease-in-out;
+
+        display: block;
+        padding: 10px;
+
+        animation-name: appear-from-top;
+        animation-duration: var(--animation-duration);
+        animation-timing-function: var(--animation-timing-funtion);
+        animation-delay: 0;
+        animation-fill-mode: forwards;
+        opacity: 0;
+      }
+
+      button {
+        animation-name: appear-from-left;
+        animation-duration: var(--animation-duration);
+        animation-timing-function: var(--animation-timing-funtion);
+        animation-delay: 0;
+        animation-fill-mode: forwards;
+        opacity: 0;
+        transform: translateX(-200px);
+
+        ~ button {
+          margin-left: 10px;
+        }
+      }
+
+      .active-route {
+        filter: saturate(200%);
+      }
+
+      @keyframes appear-from-top {
+        0% {
+          opacity: 0;
+          transform: translateY(-100%);
+        }
+        100% {
+          opacity: 1;
+          transform: translateY(0%);
+        }
+      }
+
+      @keyframes appear-from-left {
+        0% {
+          opacity: 0;
+          transform: translateX(-200px);
+        }
+        80% {
+          opacity: 0.8;
+          transform: translateX(10px);
+        }
+        100% {
+          opacity: 1;
+          transform: translateX(0%);
+        }
+      }
+
+* Because we want to reuse the animations we move them to *src/app/styles/animations.scss* and import that file in *app.component.scss* via:
+
+      @import 'styles/animations.scss';
+
+* We also import the animations file into *dashboard.component.scss* via:
+
+      @import '../styles/animations.scss';
 
 
 ## Documentation Links:
