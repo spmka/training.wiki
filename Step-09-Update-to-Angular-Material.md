@@ -5,7 +5,6 @@
 * We start with css grid layout
 * We discuss about em and rem
 * We change the icons to icon buttons that call a method when clicked
-* We do some fun animations
 
 ## Adding Angular Material package to a project
 * Open a terminal window in VSCode
