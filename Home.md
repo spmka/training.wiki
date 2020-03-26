@@ -18,3 +18,4 @@
 
 [Step-09 Update to Angular Material](https://github.com/spmka/training/wiki/Step-09-Update-to-Angular-Material)
 
+[Step-10 Create components for Logs and Hardware-Usage](https://github.com/spmka/training/wiki/Step-10-Create-components-for-Logs-and-Hardware-Usage)
