@@ -2,6 +2,8 @@
 * We enable the chrome animation tools
 * We do some fun animations
 * We use css variables
+* we install ngx charts
+* We create a first chart on our dashboard
 * We create a component for log entries
 
 ## Animations
@@ -90,7 +92,14 @@
         transform: translateX(-100%);
       }
 
+## Install ngx charts
+* Open a terminal window in VSCode
+* cd into the client directory
+* RUn the command "*npm install --save @swimlane/ngx-charts*"
 
 ## Documentation Links:
 * https://css-tricks.com/almanac/properties/a/animation/
 * https://www.w3schools.com/cssref/playit.asp?filename=playcss_animation-timing-function
+* https://github.com/swimlane/ngx-charts
+* https://swimlane.gitbook.io/ngx-charts
+* https://swimlane.github.io/ngx-charts
