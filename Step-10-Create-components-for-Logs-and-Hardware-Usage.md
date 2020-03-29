@@ -95,7 +95,8 @@
 ## Install ngx charts
 * Open a terminal window in VSCode
 * cd into the client directory
-* RUn the command "*npm install --save @swimlane/ngx-charts*"
+* Run the command "*npm install --save @swimlane/ngx-charts*"
+* Run the command "*npm install --save ng2-charts chart.js*"
 
 ## Documentation Links:
 * https://css-tricks.com/almanac/properties/a/animation/
