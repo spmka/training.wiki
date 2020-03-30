@@ -102,4 +102,6 @@
 * https://css-tricks.com/almanac/properties/a/animation/
 * https://www.w3schools.com/cssref/playit.asp?filename=playcss_animation-timing-function
 * https://xieziyu.github.io/ngx-echarts/#/home
+* https://www.echartsjs.com/en/cheat-sheet.html
 * https://xieziyu.github.io/ngx-echarts/api-doc
+* https://www.echartsjs.com/en/option.html
