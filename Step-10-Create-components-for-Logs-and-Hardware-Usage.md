@@ -92,14 +92,11 @@
         transform: translateX(-100%);
       }
 
-## Install ngx charts
-* Open a terminal window in VSCode
-* cd into the client directory
-* Run the command "*npm install --save @swimlane/ngx-charts*"
-* Run the command "*npm install --save ng2-charts chart.js*"
-
 ## Install ngx echarts
-* Run the commands "*npm install --save echarts ngx-echarts*" and "*npm install --save-dev @types/echarts*"
+* Open a terminal window in VSCode
+* cd into the *client* directory
+* Run the commands "*npm install --save echarts ngx-echarts*" 
+* Run the command "*npm install --save-dev @types/echarts*"
 
 ## Documentation Links:
 * https://css-tricks.com/almanac/properties/a/animation/
