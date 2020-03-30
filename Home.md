@@ -18,6 +18,6 @@
 
 [Step-09 Update to Angular Material](https://github.com/spmka/training/wiki/Step-09-Update-to-Angular-Material)
 
-[Step-10 Create a first chart](https://github.com/spmka/training/wiki/Step-11-Create-a-first-chart)
+[Step-10 Create a first chart](https://github.com/spmka/training/wiki/Step-10-Create-a-first-chart)
 
 [Step-11 Create components for Logs and Hardware-Usage](https://github.com/spmka/training/wiki/Step-11-Create-components-for-Logs-and-Hardware-Usage)
