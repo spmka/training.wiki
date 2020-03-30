@@ -4,7 +4,6 @@
 * We use css variables
 * we install ngx echarts
 * We create a first chart on our dashboard
-* We create a component for log entries
 
 ## Animations
 * Enable the chrome animation tools
