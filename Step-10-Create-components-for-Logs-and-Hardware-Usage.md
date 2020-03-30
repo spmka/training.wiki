@@ -2,7 +2,7 @@
 * We enable the chrome animation tools
 * We do some fun animations
 * We use css variables
-* we install ngx charts
+* we install ngx echarts
 * We create a first chart on our dashboard
 * We create a component for log entries
 
