@@ -98,9 +98,14 @@
 * Run the command "*npm install --save @swimlane/ngx-charts*"
 * Run the command "*npm install --save ng2-charts chart.js*"
 
+## Install ngx echarts
+* Run the commands "*npm install --save echarts ngx-echarts*" and "*npm install --save-dev @types/echarts*"
+
 ## Documentation Links:
 * https://css-tricks.com/almanac/properties/a/animation/
 * https://www.w3schools.com/cssref/playit.asp?filename=playcss_animation-timing-function
 * https://github.com/swimlane/ngx-charts
 * https://swimlane.gitbook.io/ngx-charts
 * https://swimlane.github.io/ngx-charts
+* https://xieziyu.github.io/ngx-echarts/#/home
+* https://xieziyu.github.io/ngx-echarts/api-doc
