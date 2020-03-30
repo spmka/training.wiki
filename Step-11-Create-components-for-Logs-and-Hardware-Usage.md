@@ -2,6 +2,9 @@
 * We create a component to show log entries per system
 * we create a component to show hardware usage per system
 * We show the created components when we click on the corresponding icon of a system
+    - Therefore we create 2 new routes
+    - We use parameter data for our routes
+* We create 2 services to get the data from the backend
 
 ## Create new components
 * Use the *nx console* to generate the components:
@@ -10,3 +13,13 @@
 * Or run the commands 
     - "*ng generate component --name=LogEntries --style=scss --skipTests*"
     - "*ng generate component --name=HarwareUsage --style=scss --skipTests*"
+
+## Create new services
+* Use the *nx console* to generate the services:
+    - LogEntries
+    - HardwareUsage
+* Or run the commands 
+    - "*ng generate service --name=LogEntries --path=log-entries --skipTests*"
+    - "*ng generate service --name=HardwareUsage --path=hardware-usage --skipTests"
+
+## Documentation links
