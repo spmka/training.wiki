@@ -97,7 +97,7 @@
 
 * Select the *Sources* tab and hit *Ctrl-P* and type a part of the filename where you want to set a breakpoint
 
-    ![](https://github.com/spmka/training/blob/master/doc/images/debug-chrome-3.jpg)
+    ![](https://github.com/spmka/training/blob/master/doc/images/debug-chrome-2.jpg)
 
 * Set a breakpoint by clicking on the left side of the editor
 * When the breakpoint is reached you can step through the code and inspect variables
