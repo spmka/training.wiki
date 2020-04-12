@@ -48,6 +48,46 @@
     ![](https://github.com/spmka/training/blob/master/doc/images/debug-server-6.jpg)
 
 ## Debugging the Client from VSCode in Chrome
+* Create a new launch configuration
+
+    ![](https://github.com/spmka/training/blob/master/doc/images/debug-client-1.jpg)
+
+* Modify *launch.json* to the following content (the first configuration is the one for the client, the second for the server (see above)):
+
+      {
+        "version": "0.2.0",
+        "configurations": [
+          {
+            "type": "chrome",
+            "request": "launch",
+            "name": "Launch Client",
+            "url": "http://localhost:4200",
+            "webRoot": "${workspaceFolder}/client"
+          },
+          {
+            "type": "node",
+            "request": "attach",
+            "name": "Attach to Server",
+            "skipFiles": [
+              "<node_internals>/**"
+            ],
+          }
+        ]
+      }
+* Create a breakpoint somewhere in the client code
+* Start the client (server) by *npm start*
+* Launch the client by running the debug configuration "*Launch Client*"
+
+    ![](https://github.com/spmka/training/blob/master/doc/images/debug-client-3.jpg)
+
+* A new Chrome window appears running the client
+* When the breakpoint is reached, you can step through the code and inspect variables
+
+    ![](https://github.com/spmka/training/blob/master/doc/images/debug-client-4.jpg)
+
+* To stop debugging just close the Chrome window or hit the stop button
+
+    ![](https://github.com/spmka/training/blob/master/doc/images/debug-client-5.jpg)
 
 
 ## Debugging the Client directly in Chrome DevTools
