@@ -91,4 +91,20 @@
 
 
 ## Debugging the Client directly in Chrome DevTools
+* Open the Chrome Developer Tools by right click and inspect or type *Ctrl-Shift-c*
+
+    ![](https://github.com/spmka/training/blob/master/doc/images/debug-chrome-1.jpg)
+
+* Select the *Sources* tab and hit *Ctrl-P* and type a part of the filename where you want to set a breakpoint
+
+    ![](https://github.com/spmka/training/blob/master/doc/images/debug-chrome-3.jpg)
+
+* Set a breakpoint by clicking on the left side of the editor
+* When the breakpoint is reached you can step through the code and inspect variables
+
+    ![](https://github.com/spmka/training/blob/master/doc/images/debug-chrome-3.jpg)
+
+** Documentation Links
+* https://developers.google.com/web/tools/chrome-devtools
+* https://developers.google.com/web/tools/chrome-devtools/shortcuts
 
