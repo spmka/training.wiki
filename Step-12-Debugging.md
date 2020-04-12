@@ -9,15 +9,12 @@
       "scripts": {
         "start": "tsnd --inspect --respawn server.ts"
       }, 
-
 * Click the Run (Debug) Button in the left toolbar of VSCode, and click "*create a launch.json file*"
 
     ![](https://github.com/spmka/training/blob/master/doc/images/debug-server-1.jpg)
-
 * Select *node* in the environment options
 
     ![](https://github.com/spmka/training/blob/master/doc/images/debug-server-2.jpg)
-
 * Modify the created file to the following content:
 
       {
@@ -33,12 +30,10 @@
           }
         ]
       }
-
 * Run *npm start* to start the server
 * Add a breakpoint by clicking on the left side of the editor
 
     ![](https://github.com/spmka/training/blob/master/doc/images/debug-server-3.jpg)
-
 * Click the Run (Debug) Button in the left toolbar of VSCode
 * Select the *"Attach to Server*" configuration
 * Click the "*Start Debugging*" Button at the top
@@ -48,6 +43,9 @@
 * Use the debugging tools on the top to step through the code and inspect variables on the left
 
     ![](https://github.com/spmka/training/blob/master/doc/images/debug-server-5.jpg) 
+* Stop debugging by using the *Disconnect* button 
+
+    ![](https://github.com/spmka/training/blob/master/doc/images/debug-server-6.jpg)
 
 ## Debugging the Client from VSCode in Chrome
 
