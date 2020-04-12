@@ -104,7 +104,7 @@
 
     ![](https://github.com/spmka/training/blob/master/doc/images/debug-chrome-3.jpg)
 
-** Documentation Links
+## Documentation Links
 * https://developers.google.com/web/tools/chrome-devtools
 * https://developers.google.com/web/tools/chrome-devtools/shortcuts
 
