@@ -23,3 +23,5 @@
 [Step-11 Create components for Logs and Hardware-Usage](https://github.com/spmka/training/wiki/Step-11-Create-components-for-Logs-and-Hardware-Usage)
 
 [Step-12 Debugging Client and Server](https://github.com/spmka/training/wiki/Step-12-Debugging-Client-and-Server)
+
+[Step-13 Container Components - Presentational Components - Communication between Components](https://github.com/spmka/training/wiki/Step-13-Container-Components---Presentational-Components---Communication-between-Components)
