@@ -5,6 +5,7 @@
     - Therefore we create 2 new routes
     - We use parameter data for our routes
 * We create 2 services to get the data from the backend
+* We play a bit with sass, [class] 
 
 ## Create new components
 * Use the *nx console* to generate the components:
@@ -23,3 +24,4 @@
     - "*ng generate service --name=HardwareUsage --path=src/app/hardware-usage --skipTests*"
 
 ## Documentation links
+* https://angular.io/api/common/NgClass
