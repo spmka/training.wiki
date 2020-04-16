@@ -1,6 +1,7 @@
 ## Content
 * We setup the server project
 * We install needed components
+* We discuss npm semantic versioning
 * We create a minimal running program to check our environment
 * We discuss what Typescript is
 * We discuss Exercise *Falsy-Truthy* from [Exercises](https://48bgc.csb.app/)
@@ -84,6 +85,7 @@ And we add one line to the file and save it line:
 The server was restartet because ts-node-dev recognized our change.
  
 ### Documentation links
+* https://docs.npmjs.com/about-semantic-versioning
 * https://www.typescriptlang.org/
 * https://expressjs.com/de/
 * https://github.com/whitecolor/ts-node-dev#ts-node-dev
