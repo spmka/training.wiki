@@ -4,7 +4,7 @@
 * We discuss npm semantic versioning
 * We create a minimal running program to check our environment
 * We discuss what Typescript is
-* We discuss Exercise *Falsy-Truthy* from [Exercises](https://48bgc.csb.app/)
+* We discuss Exercise *Falsy-Truthy* from [Exercises](https://2sk10.csb.app)
 
 ## Setup the server project
 ### Create a new directory and initialize a NodeJS project:
@@ -89,4 +89,4 @@ The server was restartet because ts-node-dev recognized our change.
 * https://www.typescriptlang.org/
 * https://expressjs.com/de/
 * https://github.com/whitecolor/ts-node-dev#ts-node-dev
-* https://48bgc.csb.app
+* https://2sk10.csb.app
