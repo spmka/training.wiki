@@ -59,7 +59,7 @@
     We define a route "*dashboard*" with its component "*DashboardComponent*".
     The component will be loaded and displayed whenever we navigate to "*http://localhost:4200/dashboard*"
 
-## Documentation links
+## Documentation Links
 * https://angular.io/guide/template-syntax#interpolation-
 * https://angular.io/guide/template-syntax#binding-syntax-an-overview
 * https://angular.io/guide/template-syntax#binding-types-and-targets
