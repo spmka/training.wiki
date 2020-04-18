@@ -33,5 +33,5 @@ After the installation we have on new dependency, a new devDependency and the *p
       }
     }
 
-## Documentation links
-https://chancejs.com
+## Documentation Links
+* https://chancejs.com
