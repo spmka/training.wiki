@@ -64,7 +64,7 @@
 
     ![](https://github.com/spmka/training/blob/master/doc/images/first-http-call.jpg)
 
-## Documentation links:
+## Documentation Links:
 * https://angular.io/guide/lifecycle-hooks#lifecycle-sequence
 * https://angular.io/guide/build#proxying-to-a-backend-server
 * https://angular.io/guide/http
