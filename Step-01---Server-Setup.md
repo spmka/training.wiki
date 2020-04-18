@@ -74,7 +74,7 @@ And we add one line to the file and save it line:
       Using ts-node version 8.6.2, typescript version 3.8.3
       Hello Wordl!
 
-### Check automatically restart of the server
+### Check automatic restart of the server
 * Change the contents of *server.ts* by adding a second exclamation mark after *World!*
 * Save *server.ts* and the terminal should show something like:
 
