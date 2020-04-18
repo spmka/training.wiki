@@ -84,7 +84,7 @@ And we add one line to the file and save it line:
 
 The server was restartet because ts-node-dev recognized our change.
  
-### Documentation links
+## Documentation Links
 * https://docs.npmjs.com/about-semantic-versioning
 * https://www.typescriptlang.org/
 * https://expressjs.com/de/
