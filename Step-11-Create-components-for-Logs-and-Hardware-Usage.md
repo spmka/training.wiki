@@ -23,5 +23,5 @@
     - "*ng generate service --name=LogEntries --path=src/app/log-entries --skipTests*"
     - "*ng generate service --name=HardwareUsage --path=src/app/hardware-usage --skipTests*"
 
-## Documentation links
+## Documentation Links
 * https://angular.io/api/common/NgClass
