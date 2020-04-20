@@ -1,5 +1,5 @@
 ## Content
-* We check the installation requirements
+* We check the [installation requirements](https://github.com/spmka/training#necessary-installations) 
 * We setup the server project
 * We install needed components
 * We discuss npm semantic versioning
