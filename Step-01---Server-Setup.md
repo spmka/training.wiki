@@ -63,7 +63,7 @@ The package.json file looks now like this:
 ## Create the server and run it
 ### Create a new file called *server.ts* in the server directory.
 And we add one line to the file and save it line:
-* *console.log("Hello Wordl!");*
+* *console.log("Hello World!");*
 
 ### Start the server
 * Open a terminal window in VSCode (Terminal -> New Terminal)
@@ -73,7 +73,7 @@ And we add one line to the file and save it line:
 
       tsnd --respawn server.ts
       Using ts-node version 8.6.2, typescript version 3.8.3
-      Hello Wordl!
+      Hello World!
 
 ### Check automatic restart of the server
 * Change the contents of *server.ts* by adding a second exclamation mark after *World!*
@@ -81,7 +81,7 @@ And we add one line to the file and save it line:
 
       [INFO] 18:55:05 Restarting: control-tower/server/server.ts has been modified
       Using ts-node version 8.6.2, typescript version 3.8.3
-      Hello Wordl!!
+      Hello World!!
 
 The server was restartet because ts-node-dev recognized our change.
  
