@@ -25,6 +25,4 @@ Open this file and replace the content with the lines below and save the file.
 Refer to the training sessions and the files in step02.
 
 ## Documentation Links
-* https://code.visualstudio.com/docs/editor/integrated-terminal
-* https://code.visualstudio.com/docs/getstarted/keybindings
 * https://expressjs.com/de/
