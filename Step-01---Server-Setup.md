@@ -90,5 +90,7 @@ The server was restartet because ts-node-dev recognized our change.
 * https://docs.npmjs.com/about-semantic-versioning
 * https://www.typescriptlang.org/
 * https://github.com/whitecolor/ts-node-dev#ts-node-dev
+* https://code.visualstudio.com/docs/editor/integrated-terminal
+* https://code.visualstudio.com/docs/getstarted/keybindings
 * https://2sk10.csb.app
 * https://codesandbox.io
