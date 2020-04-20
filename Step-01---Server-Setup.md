@@ -30,7 +30,7 @@ This command modifies the package.json file.
 [[https://github.com/spmka/training/blob/master/doc/images/init-server.jpg]]
 
 ### Modify package.json
-We open Visual Studio Code in the server directory and make 3 changes to package.json:
+We open VSCode in the control-tower directory and make 3 changes to package.json in the server sub folder:
 * replace *"main": "index.js"* with *"main": "server.ts"*
 * delete the line under *"scripts"* that begins with *"test"*, we do not need it now
 * add the following line under *"scripts"*:
