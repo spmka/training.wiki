@@ -1,4 +1,5 @@
 ## Content
+* We check the installation requirements
 * We setup the server project
 * We install needed components
 * We discuss npm semantic versioning
