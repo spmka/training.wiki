@@ -4,6 +4,7 @@
 * We install needed components
 * We discuss npm semantic versioning
 * We create a minimal running program to check our environment
+* We use the integrated terminal in VSCode (set command prompt as the default shell)
 * We discuss what Typescript is
 * We discuss Exercise *Falsy-Truthy* from [Exercises](https://2sk10.csb.app)
 
