@@ -1,6 +1,5 @@
 ## Content
 * We define some settings for VSCode
-* We use the integrated terminal in VSCode (set command prompt as the default shell)
 * We create a running server with some endpoints
 * We test the endpoints with the VSCode Plugin "*Rest-Client*"
 
@@ -28,3 +27,4 @@ Refer to the training sessions and the files in step02.
 ## Documentation Links
 * https://code.visualstudio.com/docs/editor/integrated-terminal
 * https://code.visualstudio.com/docs/getstarted/keybindings
+* https://expressjs.com/de/
