@@ -1,4 +1,5 @@
 ## Content
+* We discuss quokka.js (see also file quokka-test.ts)
 * We create a new Angular project
 * We cleanup the client directory
 * We learn what an *Angular Component* is
@@ -43,3 +44,4 @@
     
 ## Documentation Links
 * https://angular.io/guide/architecture-components
+* https://quokkajs.com/
