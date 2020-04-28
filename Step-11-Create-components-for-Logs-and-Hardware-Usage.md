@@ -12,16 +12,18 @@
     - LogEntries
     - HardwareUsage
 * Or run the commands 
-    - "*ng generate component --name=LogEntries --style=scss --skipTests*"
-    - "*ng generate component --name=HarwareUsage --style=scss --skipTests*"
+    (use --dry-run to test)
+    - "*ng generate component LogEntries --skip-tests*"
+    - "*ng generate component HarwareUsage --skip-tests*"
 
 ## Create new services
 * Use the *nx console* to generate the services:
     - LogEntries
     - HardwareUsage
 * Or run the commands 
-    - "*ng generate service --name=LogEntries --path=src/app/log-entries --skipTests*"
-    - "*ng generate service --name=HardwareUsage --path=src/app/hardware-usage --skipTests*"
+    (use --dry-run to test)
+    - "*ng generate service log-entries/LogEntries --skip-tests*"
+    - "*ng generate service hardware-usage/HardwareUsage --skip-tests*"
 
 ## Documentation Links
 * https://angular.io/api/common/NgClass
